@@ -32,7 +32,7 @@ Create a Python program that accepts a year and month from the user. The program
 
 ## 🧩 Algorithm
 
-S1: START
+S1: START.
 
 S2: Import the calendar module.
 
@@ -60,7 +60,7 @@ S13: Download the text file using Google Colab.
 
 S14: If the month is invalid, display an error message.
 
-S15: END
+S15: END.
 ## 🚀 Logic Flowchart
 
 ![Calendar Generator Flowchart](flowchart.png)
